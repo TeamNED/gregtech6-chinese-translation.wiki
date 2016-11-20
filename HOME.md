@@ -1,7 +1,4 @@
-
-### [gregtech6初级入坑](gregtech6初级入坑)
-
-### Tutorials / Guides / Examples
+### 1.基础
 * __[Permissions tutorial](Permissions-tutorial)__  **(MUST READ!!)**
   * [**Detailed explanation of the permission system**](Permissions-System-and-Zones)
   * [Permission schedules](Permission-schedules)
