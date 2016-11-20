@@ -1,11 +1,8 @@
 ### 1.基础
-* __[Permissions tutorial](Permissions-tutorial)__  
-  * [**Detailed explanation of the permission system**](Permissions-System-and-Zones)
-  * [Permission schedules](Permission-schedules)
-  * [**PermissionList.txt**](PermissionList.txt)  
-  * [Permission command-reference](Permission-Commands)
-* [**Protection (world guard) guide**](Guide-%23-Protection-(world-guard))  
-  * [**Protection reference**](Protection-%28world-guard%29)  
-* [How to set spawn](Guide%3A-How-to-set-spawn)
-* [Core Features](Core-Features)
+* __[炸锅时代，锅不炸不舒服](炸锅时代)__  
+  * [挖矿！镐子先来一箱](挖地洞须知)
+  * [我需要熔炉！哎等等，炉子你死得好惨呐](熔炉被坑指南)
+  * [想烧铁，挖粘土](初级设备指南)  
+  * [模具大法好，烫死没烦恼](模具使用指南)
+  * [坩埚我叫你爸爸行不行？](坩埚安全使用指南)
 
