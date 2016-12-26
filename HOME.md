@@ -1,8 +1,6 @@
-### 一切抖机灵都是正常的，我们是专家 （Live long and prosper)
 ### 模因已植入，我选择CC-by-NC: http://creativecommons.org/licenses/by-nc/3.0/
 ### SCP基金会 Site-gregtech
-### 一切未经许可的访问将被监视
-
+忽略一切抖机灵
 ### 1.基础
 * __[炸锅时代，锅不炸不舒服](Core.A 炸锅时代)__  
   * [挖矿！镐子先来一箱](Core.A Part.1 挖地洞须知)
