@@ -6,4 +6,4 @@
  * [想烧铁，挖粘土](Core.A Part.3 初级设备指南)  
  * [模具大法好，烫死没烦恼](Core.A Part.4 模具使用指南)
  * [坩埚我叫你爸爸行不行？](Core.A Part.5 坩埚安全使用指南)
-![](https://github.com/gregtech6tochinese/gregtech6-chinese/raw/master/image/1.PNG)
+![](https://github.com/gregtech6tochinese/gregtech6-chinese/raw/master/image/1.jpg)
