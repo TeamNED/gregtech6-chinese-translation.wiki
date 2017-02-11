@@ -7,4 +7,4 @@
  * [我可能挖了假矿石](Core.A Part.4 矿物鉴别与利用手册)
  * [坩埚我叫你爸爸你不爆炸行不行？](Core.A Part.5 坩埚安全使用指南)
 
-![](https://github.com/gregtech6tochinese/gregtech6-chinese/raw/master/image/1.jpg)
+![](https://github.com/gregtech6tochinese/gregtech6-chinese/raw/master/data/image/1.jpg)
