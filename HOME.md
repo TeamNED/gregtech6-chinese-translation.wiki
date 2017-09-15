@@ -1,4 +1,4 @@
-### 模因已植入，我选择CC-by-NC: http://creativecommons.org/licenses/by-nc/3.0/
+### 模因已植入，我选择CC-by-NC-SA: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ### SCP基金会 Site-gregtech
 忽略一切抖机灵
 ### 1.基础
