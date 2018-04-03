@@ -15,3 +15,5 @@ NED汉化组公告板
 Jnirvana: @indoorsNB 咱还是把教程的内容放到另一个仓库吧。专仓库专用。
 
 Jnirvana: 请使用Weblate的同学留意Projects里写的待翻译条目。由于Weblate里有的词条可以被替换器所搞定，也有大量空字符串，每次翻译时跳转花费了大量时间。现整理出了一份需要手动翻译的词条的列表。要翻译请直接跳转到相应词条，翻译之后自行把对应号码的卡片从Todo挪进Done
+
+Gordon: I'm so buzy these days, so i may update it after I've done all works >_<
