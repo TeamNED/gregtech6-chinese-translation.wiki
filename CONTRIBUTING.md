@@ -2,9 +2,10 @@
 如果…………
 ### 汉化文件的版本落后于格雷最新版本……
 
-1. 将`lang/source`下的两个`GregTech.lang`分别更新至最新版本
-2. 终端运行 `python source/gregtech/api/update.py`
-3. 更新`README.md`中的版本
+1. 终端运行 `python source/gregtech/api/build.py` ，复制生成的`GregTech.lang`替换`lang/source/translated/GregTech.lang`
+2. 将`lang/source`下的两个`GregTech.lang`分别更新至最新版本
+3. 终端运行 `python source/gregtech/api/update.py`
+4. 更新`README.md`中的版本
 
 ### 我想要改进汉化翻译质量……
 #### Issue
