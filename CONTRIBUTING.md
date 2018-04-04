@@ -17,4 +17,21 @@
 1. 通过文本编辑器更正`lang`下除了`source`文件夹以外的汉化项
 2. 发送Pull Request
 #### 通过正则替换器
+
+##### 运行
+
+终端输入`python source/gregtech/api/replace.py`即可运行，加上`-h`可以查看更多参数，所有参数相互独立。部分可选参数如下：
+
+- `-t TRACK`，其中`TRACK`是一个正则表达式，加入该参数将追踪替换器在键匹配`TRACK`的条目上的工作状况，输出可能包含模板、词汇、
+匹配信息。例如`-t gt.multiitem.+`将输出替换器在匹配正则表达式`gt.multiitem.+`的条目的工作状况。
+- `-w WORKSPACE`，其中`WORKSPACE`是一系列字符串，每个字符串都是`config/division.yml`中的`name`字段中的内容。加入该参数将限制替换器的工作范围在`config/division.yml`中对应的划分区间下。例如`-w qt oredict`将替换`lang/qt`和`lang/oredict`下的内容。
+- `-n N`，其中`N`为正整数，加入该参数将限制输出含调试信息的条目数量为至多N个。
+
+##### 调整`config/patterns.yml`
+(WIP)
+
+##### 调整`config/glossary.yml`
+(WIP)
+
+##### 调整`config/exceptions.yml`
 (WIP)
