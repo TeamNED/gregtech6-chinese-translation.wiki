@@ -2,11 +2,11 @@
 如果…………
 ### 汉化文件的版本落后于格雷最新版本……
 
+0. <del>下载Python，装好pip，</del>终端运行 `pip install pyyaml`
 1. 终端运行 `python source/gregtech/api/build.py` ，复制生成的`GregTech.lang`替换`lang/source/translated/GregTech.lang`
 2. 将`lang/source`下的两个`GregTech.lang`分别更新至最新版本
 3. 终端运行 `python source/gregtech/api/update.py`
 4. 更新`README.md`中的版本
-#### 注意，该操作需要[Python](https://www.python.org/)和[Pyyaml](https://github.com/yaml/pyyaml)支持
 
 ### 我想要改进汉化翻译质量……
 #### Issue
