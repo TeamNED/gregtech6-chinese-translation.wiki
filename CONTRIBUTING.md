@@ -6,10 +6,7 @@
 2. 将`lang/source`下的两个`GregTech.lang`分别更新至最新版本
 3. 终端运行 `python source/gregtech/api/update.py`
 4. 更新`README.md`中的版本
-**注意，需要Python和Pyyaml环境
-*传送门：
-*Python官网：https://www.python.org/
-*Pyyaml：https://github.com/yaml/pyyaml
+*. 注意，该操作需要[Python](https://www.python.org/)和[Pyyaml](https://github.com/yaml/pyyaml)支持
 
 ### 我想要改进汉化翻译质量……
 #### Issue
